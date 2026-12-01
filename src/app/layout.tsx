@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     "VFIVE Pearl offers ready to occupy 2 and 3 BHK flats in Kumarapuram, Trivandrum, about 1 km from Medical College. K-RERA registered. Book a site visit.",
   authors: [{ name: "VFive Homes" }],
     icons: {
-    icon: "/projects/pearl/favicon.png",
+    icon: "/projects/pearl/vfive-pearl-flats-in-kumarapuram/favicon.png",
   },
 
   openGraph: {
